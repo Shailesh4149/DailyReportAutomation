@@ -1,0 +1,11 @@
+.env
+__pycache__/
+logs/
+reports/*.csv
+reports/*.xlsx
+reports/*.xls
+output_report.html
+*.pyc
+.vscode/
+.idea/
+*.bat
